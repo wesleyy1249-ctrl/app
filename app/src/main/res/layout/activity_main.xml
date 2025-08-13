@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Endereço da Carteira Monero:" />
+
+    <EditText
+        android:id="@+id/wallet_address"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Sua carteira XMR"
+        android:inputType="text"
+        android:maxLines="1" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="URL da Pool de Mineração (host:porta):" />
+
+    <EditText
+        android:id="@+id/pool_url"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ex: pool.supportxmr.com:3333"
+        android:inputType="text"
+        android:maxLines="1" />
+
+    <Button
+        android:id="@+id/start_stop_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="24dp"
+        android:text="Iniciar Mineração" />
+
+    <TextView
+        android:id="@+id/status_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="24dp"
+        android:text="Status: Parado"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/hashrate_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:text="Hash Rate: 0 H/s"
+        android:textSize="18sp" />
+
+</LinearLayout>

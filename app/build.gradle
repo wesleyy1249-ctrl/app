@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.monerominer'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "com.example.monerominer"
+        minSdk 21
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Proguard is not needed for this simple app
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    // This block configures the external native build, using CMake.
+    externalNativeBuild {
+        cmake {
+            path "src/main/cpp/CMakeLists.txt"
+            version "3.18.1" // A common version available with Android Studio
+        }
+    }
+}
+
+dependencies {
+    // No external dependencies needed for this simple app
+}
